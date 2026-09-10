@@ -1,8 +1,14 @@
-## Yo 👋
-Estudo na faculdade UnixMax em Indaiatuba cursando Inteligencia Artificial 
-Sou Programador novato, ainda não aprendi muito coisa estou no inicio do curso
-Já fiz um curso de Arduíno de 5 horas por causa de uma atividade complementar da minha escola do ensino médio 
+# Olá, eu sou o Kayky
 
+Estudante de Bacharelado em Inteligência Artificial com foco em
+**Engenharia de Dados**.
+
+Desenvolvo projetos com **Python, SQL, PostgreSQL, Docker e Apache Airflow**,
+explorando ETL/ELT, qualidade de dados, testes e orquestração de pipelines.
+
+Atualmente estudo **Apache Spark, Big Data, sistemas distribuídos e Cloud**,
+com o objetivo de atuar na interseção entre **Data Engineering e
+infraestrutura de dados para IA**.
 
 
 
